@@ -1,0 +1,11 @@
+mode=dmenu
+width=400
+lines=8
+line_wrap=word
+term=alacritty
+prompt=Search...
+hide_search=false
+hide_actions=true
+sort_order=default
+allow_markup=true
+allow_images=false

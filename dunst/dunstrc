@@ -1,0 +1,14 @@
+[global]
+    font = GohuFont Nerd Font 10
+    corner_radius = 0
+    frame_width = 2
+    separator_height = 2
+    padding = 10
+    horizontal_padding = 10
+    frame_color = "#FFB000"
+    separator_color = "#FFB000"
+
+[urgency_normal]
+    background = "#000000"
+    foreground = "#FFB000"
+    timeout = 5

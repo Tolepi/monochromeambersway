@@ -1,0 +1,37 @@
+# Alacritty Configuration - Monochrome Amber
+[window]
+padding = { x = 15, y = 15 }
+opacity = 1.0
+
+[font]
+size = 11.9
+normal = { family = "GohuFont 11Nerd Font", style = "Regular" }
+
+[colors.primary]
+background = "#000000"
+foreground = "#FFB000"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#FFB000"
+
+# Definición de la paleta Amber (básica)
+[colors.normal]
+black   = "#000000"
+red     = "#FFB000"
+green   = "#FFB000"
+yellow  = "#FFB000"
+blue    = "#FFB000"
+magenta = "#FFB000"
+cyan    = "#FFB000"
+white   = "#FFB000"
+
+[colors.bright]
+black   = "#333333"
+red     = "#FFB000"
+green   = "#FFB000"
+yellow  = "#FFB000"
+blue    = "#FFB000"
+magenta = "#FFB000"
+cyan    = "#FFB000"
+white   = "#FFB000"

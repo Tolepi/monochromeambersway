@@ -1,0 +1,35 @@
+* {
+    font-family: "GohuFont11 Nerd Font", monospace;
+    font-size: 14px;
+}
+
+window {
+    background-color: #000000;
+    border: 2px solid #FFB000;
+    border-radius: 0px; /* Esquinas cuadradas */
+    padding: 2px;       /* Ajuste para que se vea compacto */
+}
+
+#input {
+    background-color: #000000;
+    color: #FFB000;
+    border: 1px solid #FFB000;
+    margin: 2px;
+    padding: 5px;
+    border-radius: 0px;
+}
+
+#entry {
+    background-color: #000000;
+    color: #FFB000;
+    padding: 5px;
+    border-radius: 0px;
+    border: 1px solid #FFB000;
+}
+
+#entry:selected {
+    background-color: #FFB000;
+    color: #000000;
+    border: 1px solid #FFB000;
+    outline: none;
+}

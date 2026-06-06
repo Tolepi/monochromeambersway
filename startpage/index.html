@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* Definición de GohuFont o Terminus */
+        @font-face { font-family: 'Gohu Nerd Font'; src: local('GohuFont11 Nerd Font'); }
+        
+        body { 
+            background: #000000; 
+            color: #FFB000; 
+            font-family: 'Terminess Nerd Font', 'Gohu', monospace; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+
+        .clock { font-size: 2rem; margin-bottom: 20px; border-bottom: 2px solid #FFB000; }
+        
+        input { 
+            background: #000000; border: 2px solid #FFB000; color: #FFB000; 
+            padding: 10px; width: 400px; font-family: inherit; font-size: 1.2rem;
+            text-align: center; outline: none;
+        }
+
+        .suggestions { margin-top: 30px; display: flex; gap: 20px; }
+        .sug { border: 1px solid #FFB000; padding: 5px 15px; cursor: pointer; }
+        .sug:hover { background: #FFB000; color: #000000; }
+
+        .footer { position: absolute; bottom: 20px; left: 20px; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <div class="clock" id="clock">00:00</div>
+
+    <form action="https://www.google.com/search" method="get">
+        <input type="text" name="q" placeholder=">_ Look." autofocus autocomplete="off">
+    </form>
+
+    <div class="suggestions">
+        <div class="sug" onclick="window.location='https://pony.town'">Pony Town</div>
+        <div class="sug" onclick="window.location='https://github.com'">GitHub</div>
+    </div>
+
+    <div class="footer">Under everything, theres something else, right?</div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').innerText = now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>

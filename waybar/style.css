@@ -1,0 +1,39 @@
+* {
+    font-family: "GohuFont11 Nerd Font", monospace;
+    font-size: 13px; /* Las fuentes bitmap como Gohu suelen verse mejor en tamaños pequeños */
+    border: none;
+}
+
+window#waybar {
+    background-color: #000000;
+    border: 2px solid #FFB000;
+    border-radius: 0px;
+    color: #FFB000;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    color: #FFB000;
+}
+
+#workspaces button.focused {
+    background: #FFB000;
+    color: #000000;
+    border-radius: 0px;
+}
+
+/* Estilo para todos los módulos */
+#cpu, #memory, #temperature, #network, #pulseaudio, #battery, #clock {
+    padding: 0 10px;
+    color: #FFB000;
+}
+
+#clock {
+    font-weight: bold;
+}
+
+/* Indicador de temperatura si sube mucho */
+#temperature.critical {
+    background-color: #FF0000;
+    color: #000000;
+}

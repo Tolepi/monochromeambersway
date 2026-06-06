@@ -1,0 +1,45 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 12,
+    "margin-left": 150,
+    "margin-right": 150,
+    "spacing": 10,
+    
+    "modules-left": ["sway/workspaces", "sway/mode"],
+    "modules-center": ["clock"],
+    "modules-right": ["network", "cpu", "temperature", "memory", "pulseaudio", "battery"],
+    
+    "sway/workspaces": {
+        "format": "{name}",
+        "persistent-workspaces": { "1": [], "2": [], "3": [] }
+    },
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "󰈀  LAN",
+        "format-disconnected": "󰌙  Off"
+    },
+    "cpu": {
+        "format": "  {usage}%"
+    },
+    "temperature": {
+        "format": " {temperatureC}°C"
+    },
+    "memory": {
+        "format": "  {percentage}%"
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰖁 Muted",
+        "format-icons": { "default": [" "] }
+    },
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-icons": [" ", " ", " ", " ", " "]
+    },
+    "clock": {
+        "format": "{:%H:%M  %d/%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    }
+}
